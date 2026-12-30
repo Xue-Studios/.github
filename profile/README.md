@@ -17,6 +17,7 @@ A modular, zero-eval, pure-Rust family of IEEE-754 `float64` deterministic engin
 - **[CGRM-Audio](https://github.com/Xue-Studios/CGRM-Audio)** — Deterministic `float64` symphonic multi-track DSP synthesis, acoustic wave physics (Doppler, beats, Fourier series), bit-exact `.WAV` + `1600×900` STFT spectrograms.
 - **[CGRM-3D](https://github.com/Xue-Studios/CGRM-3D)** — Parametric CSG/SDF 3D CAD engine with guaranteed-watertight Binary `.STL` / colored `.GLB` / `.OBJ` export, floating-part diagnostics, and 4-view PBR studio raymarching.
 - **[CGRM-Logic](https://github.com/Xue-Studios/CGRM-Logic)** — Exact formal logic & program verification engine: Tseitin CNF + DPLL SAT/equivalence prover, finite-domain CSP solver, stratified Datalog deduction, dependency cycle detector, and `1600×900` proof sheets.
+- **[CGRM-Inverse](https://github.com/Xue-Studios/CGRM-Inverse)** — Deterministic inverse-graphics engine decomposing real PNGs into 2D Fourier wave harmonics, parametric SDF equations, K-means palettes, and residual error heatmaps.
 - **[CGRM-Lab](https://github.com/Xue-Studios/CGRM-Lab)** — Local-first scientific blackboard & A/B studio connecting local or cloud LLMs to CGRM coprocessors.
 - **[CGRM-Sci-LoRA](https://github.com/Xue-Studios/CGRM-Sci-LoRA)** — Verified bilingual scientific + canvas datasets and QLoRA fine-tuning pipelines for small local models.
 - **Web Portal & Arena:** [cgrm.xuestudios.com](https://cgrm.xuestudios.com)
