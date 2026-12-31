@@ -1,53 +1,53 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/xue-studios-banner.png" alt="Xue Studios LLC" width="680" />
-</p>
+<a href="https://xuestudios.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/xue-studios-banner-dark.png" />
+    <img src="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/xue-studios-banner.png" alt="Xue Studios. First the numbers, then the picture. An astronaut in profile, drawn with strips of numbers, each colored by its value" width="100%" />
+  </picture>
+</a>
 
-# Xue Studios LLC
+Xue Studios makes software for what travels as data: images that carry their own words, light from any screen, and calculations you can check.
 
-**Xue Studios LLC** is an engineering and creative technology studio dedicated to deterministic scientific computing, spatial media runtimes, and open standards.
+**[xuestudios.com](https://xuestudios.com)** | **[Media](https://xuestudios.com/media)** | **[Light](https://xuestudios.com/light)** | **[Science](https://xuestudios.com/science)**
 
----
+## Media: one picture, many languages
 
-## CGRM — Deterministic Coprocessors for AI & Science
+**OIM** (Object Interactive Media) is an open format for interactive images. The words travel inside the file as text, so the same PNG can change language, move and stay editable. Any app still opens it.
 
-A modular, zero-eval, pure-Rust family of IEEE-754 `float64` deterministic engines that plug into local or cloud LLMs as attachable "backpacks" — replacing hallucinated math, visuals, sound, and geometry with bit-exact verified outputs:
+<a href="https://oim.media"><img src="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/oim-hero-specimen.png" alt="A beam of light on a dark wall, with the words: Light needs no translation. One file, ten languages, the text lives inside the image" width="100%" /></a>
 
-- **[CGRM](https://github.com/Xue-Studios/CGRM)** — Core deterministic `float64` scientific verifier: SI dimensional analysis, CODATA 2022 constants, IUPAC periodic table, `Cl(0,0,1)` exact RSS uncertainty propagation, solvers, and WASM/CLI runtime.
-- **[CGRM-Canvas](https://github.com/Xue-Studios/CGRM-Canvas)** — Resolution-independent `float64` mathematical image synthesis & scientific figure engine with bit-exact PNG `SHA-256` and deterministic labels.
-- **[CGRM-Audio](https://github.com/Xue-Studios/CGRM-Audio)** — Deterministic `float64` symphonic multi-track DSP synthesis, acoustic wave physics (Doppler, beats, Fourier series), bit-exact `.WAV` + `1600×900` STFT spectrograms.
-- **[CGRM-3D](https://github.com/Xue-Studios/CGRM-3D)** — Parametric CSG/SDF 3D CAD engine with guaranteed-watertight Binary `.STL` / colored `.GLB` / `.OBJ` export, floating-part diagnostics, and 4-view PBR studio raymarching.
-- **[CGRM-Logic](https://github.com/Xue-Studios/CGRM-Logic)** — Exact formal logic & program verification engine: Tseitin CNF + DPLL SAT/equivalence prover, finite-domain CSP solver, stratified Datalog deduction, dependency cycle detector, and `1600×900` proof sheets.
-- **[CGRM-Inverse](https://github.com/Xue-Studios/CGRM-Inverse)** — Deterministic inverse-graphics engine decomposing real PNGs into 2D Fourier wave harmonics, parametric SDF equations, K-means palettes, and residual error heatmaps.
-- **[CGRM-Lab](https://github.com/Xue-Studios/CGRM-Lab)** — Local-first scientific blackboard & A/B studio connecting local or cloud LLMs to CGRM coprocessors.
-- **[CGRM-Sci-LoRA](https://github.com/Xue-Studios/CGRM-Sci-LoRA)** — Verified bilingual scientific + canvas datasets and QLoRA fine-tuning pipelines for small local models.
-- **Web Portal & Arena:** [cgrm.xuestudios.com](https://cgrm.xuestudios.com)
+[Website](https://oim.media) | [Docs](https://oim.media/docs/) | [Source code](https://github.com/oim-media/oim) | [OIM Studio](https://studio.oim.media), the editor
 
----
+On npm, [`@oim-media/player-oim`](https://www.npmjs.com/package/@oim-media/player-oim) shows OIM images on a web page, and [`@oim-media/core`](https://www.npmjs.com/package/@oim-media/core) reads the files.
 
-## Spatial Graphics & Interactive Media
+## Light: your picture, on another screen
 
-### Object Interactive Media (OIM)
+**Phosphor Studio** works out how each point of light would look on a tube, a handheld console or e-ink. It runs in your browser, on your own graphics card, and nothing is uploaded.
 
-Object Interactive Media is an open container format that bridges visual raster media and the interactive web. It embeds multilingual, accessible, and kinetic DOM layers directly inside standard PNG files, enabling universal visual parity across platforms while unlocking real-time interaction in modern web runtimes.
+<a href="https://phosphor.xuestudios.com"><img src="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/phosphor-screens.jpg" alt="The same astronaut on four screens: a color tube, a handheld console, e-ink and an amber terminal" width="100%" /></a>
 
-<p align="center">
-  <a href="https://oim.media" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/oim-hero-specimen.png" alt="Object Interactive Media" width="680" />
-  </a>
-</p>
+[Open the free beta](https://phosphor.xuestudios.com) | [Phosphor Grid Render](https://github.com/Xue-Studios/Phosphor-Grid-Render), the open-source renderer
 
-- **Platform:** [oim.media](https://oim.media) · **Authoring Studio:** [studio.oim.media](https://studio.oim.media)
-- **Core Decoders:** `@oim/core` · **Web Component:** `@oim/player-oim`
+## Science: the number, or the reason there isn't one
 
-### Phosphor Grid Render
+Language models write well and calculate badly. **CGRM** does the calculation for them, checks the units and says so when something doesn't fit. [Try it in your browser](https://cgrm.xuestudios.com).
 
-- **[Phosphor-Grid-Render](https://github.com/Xue-Studios/Phosphor-Grid-Render)** — GPU-accelerated CRT phosphor sub-pixel renderer built with TypeScript, WebGL 2, and Vite.
+| Project | What it does |
+| :--- | :--- |
+| [CGRM](https://github.com/Xue-Studios/CGRM) | The engine: calculations with units, limits and uncertainty |
+| [CGRM-Canvas](https://github.com/Xue-Studios/CGRM-Canvas) | Draws data, curves and pictures from formulas |
+| [CGRM-Lab](https://github.com/Xue-Studios/CGRM-Lab) | A desktop app where a model works on a problem and CGRM checks it |
+| [CGRM-Sci-LoRA](https://github.com/Xue-Studios/CGRM-Sci-LoRA) | Trains a small model to write science questions as CGRM commands |
 
----
+Four newer experiments share its rules: [3D](https://github.com/Xue-Studios/CGRM-3D) for solid shapes, [Audio](https://github.com/Xue-Studios/CGRM-Audio) for sound, [Logic](https://github.com/Xue-Studios/CGRM-Logic) for proofs, and [Inverse](https://github.com/Xue-Studios/CGRM-Inverse) to turn a picture back into formulas.
 
-## Contact & Governance
+## Licenses
 
-- **Website:** [xuestudios.com](https://xuestudios.com)
-- **General Inquiries:** [contact@xuestudios.com](mailto:contact@xuestudios.com)
-- **Security Disclosures:** [security@xuestudios.com](mailto:security@xuestudios.com) (see [SECURITY.md](SECURITY.md))
-- **Platform Support (OIM):** [support@oim.media](mailto:support@oim.media)
+OIM and the CGRM projects use the Apache License 2.0, and Phosphor Grid Render uses the MIT License. The model that CGRM-Sci-LoRA builds on has its own terms, which are in that repository.
+
+## Contact
+
+- **General:** [contact@xuestudios.com](mailto:contact@xuestudios.com)
+- **Help with OIM:** [support@oim.media](mailto:support@oim.media)
+- **Security:** [security@xuestudios.com](mailto:security@xuestudios.com). Please read the [security policy](https://github.com/Xue-Studios/.github/blob/main/SECURITY.md) first.
+
+<sub>Xue Studios LLC, Norfolk, Nebraska. The astronaut is made from a photograph by <a href="https://www.pexels.com/photo/person-wearing-space-suit-and-helmet-in-outerspace-7169857/">cottonbro studio</a>.</sub>
