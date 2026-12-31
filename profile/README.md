@@ -1,8 +1,8 @@
 <p>
 <a href="https://xuestudios.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xue-Studios/.github/claude/project-thread-nchnby/brand-assets/xue-studios-banner-dark.png" />
-    <img src="https://raw.githubusercontent.com/Xue-Studios/.github/claude/project-thread-nchnby/brand-assets/xue-studios-banner.png" alt="Xue Studios. First the numbers, then the picture. An astronaut in profile, drawn with strips of numbers, each colored by its value" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/xue-studios-banner-dark.png" />
+    <img src="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/xue-studios-banner.png" alt="Xue Studios. First the numbers, then the picture. An astronaut in profile, drawn with strips of numbers, each colored by its value" width="100%" />
   </picture>
 </a>
 </p>
@@ -15,7 +15,7 @@ Xue Studios makes software for what travels as data: images that carry their own
 
 **OIM** (Object Interactive Media) is an open format for interactive images. The words travel inside the file as text, so the same PNG can change language, move and stay editable. Any app still opens it.
 
-<a href="https://oim.media"><img src="https://raw.githubusercontent.com/Xue-Studios/.github/claude/project-thread-nchnby/brand-assets/oim-hero-specimen.png" alt="A beam of light on a dark wall, with the words: Light needs no translation. One file, ten languages, the text lives inside the image" width="100%" /></a>
+<a href="https://oim.media"><img src="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/oim-hero-specimen.png" alt="A beam of light on a dark wall, with the words: Light needs no translation. One file, ten languages, the text lives inside the image" width="100%" /></a>
 
 [Website](https://oim.media) | [Docs](https://oim.media/docs/) | [Source code](https://github.com/oim-media/oim) | [OIM Studio](https://studio.oim.media), the editor
 
@@ -25,7 +25,7 @@ On npm, [`@oim-media/player-oim`](https://www.npmjs.com/package/@oim-media/playe
 
 **Phosphor Studio** works out how each point of light would look on a tube, a handheld console or e-ink. It runs in your browser, on your own graphics card, and nothing is uploaded.
 
-<a href="https://phosphor.xuestudios.com"><img src="https://raw.githubusercontent.com/Xue-Studios/.github/claude/project-thread-nchnby/brand-assets/phosphor-screens.jpg" alt="The same astronaut on four screens: a color tube, a handheld console, e-ink and an amber terminal" width="100%" /></a>
+<a href="https://phosphor.xuestudios.com"><img src="https://raw.githubusercontent.com/Xue-Studios/.github/main/brand-assets/phosphor-screens.jpg" alt="The same astronaut on four screens: a color tube, a handheld console, e-ink and an amber terminal" width="100%" /></a>
 
 [Open the free beta](https://phosphor.xuestudios.com) | [Phosphor Grid Render](https://github.com/Xue-Studios/Phosphor-Grid-Render), the open-source renderer
 
