@@ -1,9 +1,11 @@
+<p>
 <a href="https://xuestudios.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Xue-Studios/.github/claude/project-thread-nchnby/brand-assets/xue-studios-banner-dark.png" />
     <img src="https://raw.githubusercontent.com/Xue-Studios/.github/claude/project-thread-nchnby/brand-assets/xue-studios-banner.png" alt="Xue Studios. First the numbers, then the picture. An astronaut in profile, drawn with strips of numbers, each colored by its value" width="100%" />
   </picture>
 </a>
+</p>
 
 Xue Studios makes software for what travels as data: images that carry their own words, light from any screen, and calculations you can check.
 
